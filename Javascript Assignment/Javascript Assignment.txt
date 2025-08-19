@@ -1,0 +1,119 @@
+Module 1
+
+
+Q1. What is JavaScript? Explain the role of JavaScript in web development.
+=>  JavaScript is a high-level, interpreted programming language that is primarily used to make web pages interactive and dynamic. It is one of the core technologies of the web, along with HTML (HyperText Markup Language) and CSS (Cascading Style Sheets).
+
+It was originally created to run in web browsers but is now also used on the server side through platforms like Node.js.
+
+
+Role of JavaScript in Web Development
+JavaScript plays a vital role in web development and is responsible for making websites:
+
+1. Interactive
+JavaScript adds interactivity to websites, such as:
+
+Image sliders
+
+Drop-down menus
+
+Form validations
+
+Modals and popups
+
+Tabs and accordions
+
+2. Dynamic Content Manipulation
+JavaScript can change the HTML content and CSS styles dynamically without reloading the page. This is done using the DOM (Document Object Model).
+3. Form Validation
+Before submitting a form, JavaScript can check if the user filled it out correctly:
+
+Required fields
+
+Email format
+
+Password strength
+
+4. Event Handling
+JavaScript handles user actions like:
+
+Clicks
+
+Hovering
+
+Typing
+
+Submitting forms
+5. Asynchronous Communication (AJAX)
+JavaScript can send and receive data in the background without refreshing the page. This is the base of:
+
+Live search
+
+Chat applications
+
+Real-time notifications
+
+6. Frontend Frameworks & Libraries
+Modern JavaScript frameworks help build complex user interfaces:
+
+React.js
+
+Angular
+
+Vue.js
+These enhance performance and maintainability.
+
+7. Server-Side Development
+With Node.js, JavaScript is also used on the server, making it possible to use JavaScript for full-stack development (both frontend and backend).
+
+
+
+
+
+Q2. How is JavaScript different from other programming languages like Python orJava?
+=> JavaScript, Python, and Java are all powerful programming languages, but they differ in syntax, execution environment, use cases, and features. Here's a clear comparison to help you understand the differences:
+
+JavaScript is mainly used for frontend development and making web pages interactive. It also works on the backend via Node.js.
+
+Python is great for beginners, used in data science, machine learning, automation, and backend development.
+
+Java is a strongly-typed, object-oriented language widely used in enterprise systems and Android development.
+
+
+
+
+
+Q3.  Discuss the use of <script> tag in HTML. How can you link an external JavaScript file to an HTML document?
+=>  	The <script> tag is used in HTML to define or include JavaScript code. It can either contain the script directly inside the tag or link to an external JavaScript file.
+
+Embed JavaScript code directly in HTML:
+	<script>
+	  alert("Hello, world!");
+	</script>
+
+Link external JavaScript files:
+	<script src="script.js"></script>
+
+
+
+
+Module 2
+
+Q1. What are variables in JavaScript? How do you declare a variable using var, let,and const?
+=>  Variables in JavaScript are used to store data that can be used and manipulated throughout a program. You can think of a variable as a container that holds a value.
+
+	Keyword	Scope	Reassignable	Hoisted	Use Case
+var	Function	✅ Yes	✅ Yes (with undefined)	Legacy code (older JS)
+let	Block	✅ Yes	✅ Yes (not initialized)	General use
+const	Block	❌ No	✅ Yes (not initialized)	Constants (fixed values)
+
+Notes
+Use **let** for variables that may change.
+
+Use **const** for values that should never change.
+
+Avoid using **var** in modern JavaScript unless required for compatibility.
+
+
+
+
